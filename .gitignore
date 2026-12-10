@@ -1,0 +1,11 @@
+
+# graphify-axet
+.graphify/
+[Bb]in/
+[Oo]bj/
+*.dll
+*.pdb
+*.exe
+*.cache
+*.user
+*.suo
